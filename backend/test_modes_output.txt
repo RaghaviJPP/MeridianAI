@@ -1,0 +1,133 @@
+{
+  "path": "/Users/raghavijp/meridian-ai/.meridian/chroma",
+  "timestamp": "2026-12-06T01:40:12.727727Z",
+  "level": "info",
+  "severity": "INFO",
+  "event": "Using local Chroma vector store"
+}
+HTTP Request: POST https: //generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+
+=== similarity: 3 chunk(s) go into the prompt
+  local: //aldermoor_procurement_policy.pdf  (844 characters)
+  local: //eu_tariff_schedule_excerpt.pdf  (644 characters)
+  local: //aldermoor_annual_report_fy2024.pdf  (949 characters)
+{
+  "query": "What payment terms do servo motor suppliers get?",
+  "retriever_type": "similarity",
+  "timestamp": "2026-12-06T01:40:13.266198Z",
+  "level": "info",
+  "severity": "INFO",
+  "event": "RAG query received"
+}
+HTTP Request: POST https: //generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+AFC is enabled with max remote calls: 10.
+HTTP Request: POST https: //generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+{
+  "answer": "Servo motor suppliers receive standard Net-45 payment terms, provided they have a credit score of 75 or higher (classified as low risk).",
+  "timestamp": "2026-12-06T01:40:14.276445Z",
+  "level": "info",
+  "severity": "INFO",
+  "event": "RAG answer generated"
+}
+  one full answer took 1.0 s
+  Servo motor suppliers receive standard Net-45 payment terms, provided they have a credit score of 75 or higher (classified as low risk).
+AFC is enabled with max remote calls: 10.
+HTTP Request: POST https: //generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+{
+  "queries": [
+    "What payment terms do servo motor suppliers get?",
+    "What are the typical payment conditions offered by servo motor manufacturers?",
+    "How do servo motor suppliers usually structure their payment terms?",
+    "What payment arrangements are standard when purchasing from servo motor vendors?"
+  ],
+  "timestamp": "2026-12-06T01:40:15.074670Z",
+  "level": "info",
+  "severity": "INFO",
+  "event": "MultiQuery rewrites"
+}
+HTTP Request: POST https: //generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+HTTP Request: POST https: //generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+HTTP Request: POST https: //generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+HTTP Request: POST https: //generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+
+=== multiquery: 3 chunk(s) go into the prompt
+  local: //aldermoor_procurement_policy.pdf  (844 characters)
+  local: //eu_tariff_schedule_excerpt.pdf  (644 characters)
+  local: //aldermoor_annual_report_fy2024.pdf  (949 characters)
+{
+  "query": "What payment terms do servo motor suppliers get?",
+  "retriever_type": "multiquery",
+  "timestamp": "2026-12-06T01:40:15.911529Z",
+  "level": "info",
+  "severity": "INFO",
+  "event": "RAG query received"
+}
+AFC is enabled with max remote calls: 10.
+HTTP Request: POST https: //generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+{
+  "queries": [
+    "What payment terms do servo motor suppliers get?",
+    "What are the typical payment conditions offered by servo motor manufacturers?",
+    "How do servo motor suppliers usually structure their payment terms?",
+    "What payment arrangements are standard when purchasing from servo motor vendors?"
+  ],
+  "timestamp": "2026-12-06T01:40:16.613450Z",
+  "level": "info",
+  "severity": "INFO",
+  "event": "MultiQuery rewrites"
+}
+HTTP Request: POST https: //generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+HTTP Request: POST https: //generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+HTTP Request: POST https: //generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+HTTP Request: POST https: //generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+AFC is enabled with max remote calls: 10.
+HTTP Request: POST https: //generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+{
+  "answer": "Servo motor suppliers receive standard Net-45 payment terms, provided they have a credit score of 75 or higher (classified as low risk).",
+  "timestamp": "2026-12-06T01:40:18.008980Z",
+  "level": "info",
+  "severity": "INFO",
+  "event": "RAG answer generated"
+}
+  one full answer took 2.1 s
+  Servo motor suppliers receive standard Net-45 payment terms, provided they have a credit score of 75 or higher (classified as low risk).
+HTTP Request: POST https: //generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+AFC is enabled with max remote calls: 10.
+AFC is enabled with max remote calls: 10.
+AFC is enabled with max remote calls: 10.
+AFC is enabled with max remote calls: 10.
+HTTP Request: POST https: //generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+HTTP Request: POST https: //generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+HTTP Request: POST https: //generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+HTTP Request: POST https: //generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+
+=== contextual: 1 chunk(s) go into the prompt
+  local: //aldermoor_procurement_policy.pdf  (193 characters)
+{
+  "query": "What payment terms do servo motor suppliers get?",
+  "retriever_type": "contextual",
+  "timestamp": "2026-12-06T01:40:18.921177Z",
+  "level": "info",
+  "severity": "INFO",
+  "event": "RAG query received"
+}
+HTTP Request: POST https: //generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+AFC is enabled with max remote calls: 10.
+AFC is enabled with max remote calls: 10.
+AFC is enabled with max remote calls: 10.
+AFC is enabled with max remote calls: 10.
+HTTP Request: POST https: //generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+HTTP Request: POST https: //generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+HTTP Request: POST https: //generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+HTTP Request: POST https: //generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+AFC is enabled with max remote calls: 10.
+HTTP Request: POST https: //generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+{
+  "answer": "Servo motor suppliers receive standard Net-45 payment terms, provided they have a credit score of 75 or higher.",
+  "timestamp": "2026-12-06T01:40:21.541785Z",
+  "level": "info",
+  "severity": "INFO",
+  "event": "RAG answer generated"
+}
+  one full answer took 2.6 s
+  Servo motor suppliers receive standard Net-45 payment terms, provided they have a credit score of 75 or higher.

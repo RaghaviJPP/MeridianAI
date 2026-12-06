@@ -9,6 +9,7 @@ wheels/
 # Virtual environments
 .venv
 .env
+.env.example
 .meridian/
 logs/
 node_modules/
